@@ -1,4 +1,4 @@
-<img src="./assets/banner.png" width="100%" alt="Sufiyan Ahmed — Business Data Analyst">
+<img src="banner.png" width="100%" alt="Sufiyan Ahmed — Business Data Analyst">
 
 <p align="center">
   <strong>Business Data Analyst at KisanKraft Limited &nbsp; · &nbsp; Bengaluru, India</strong><br>
